@@ -1,7 +1,7 @@
 [package]
 name = "sqd-worker"
 license = "AGPL-3.0-or-later"
-version = "2.17.1"
+version = "2.18.0"
 edition = "2021"
 
 [features]
@@ -71,9 +71,9 @@ sqd-contract-client = { git = "https://github.com/subsquid/sqd-network.git", rev
 sqd-messages = { git = "https://github.com/subsquid/sqd-network.git", rev = "f41e6b1", version = "3.0.0", features = ["bitstring"] }
 sqd-network-transport = { git = "https://github.com/subsquid/sqd-network.git", rev = "f41e6b1", version = "3.0.0", features = ["worker", "metrics"] }
 
-sqd-query = { git = "https://github.com/subsquid/data.git", rev = "aa62e79", features = ["parquet"] }
-sqd-polars = { git = "https://github.com/subsquid/data.git", rev = "aa62e79" }
-sqd-query-engine = { git = "https://github.com/subsquid/sqd-query-engine.git", rev = "fee829e" }
+sqd-query = { git = "https://github.com/subsquid/data.git", rev = "a13618e3fa14d90893ebe3cd4722f20d9758f63d", features = ["parquet"] }
+sqd-polars = { git = "https://github.com/subsquid/data.git", rev = "a13618e3fa14d90893ebe3cd4722f20d9758f63d" }
+sqd-query-engine = { git = "https://github.com/subsquid/sqd-query-engine.git", rev = "31f556a3030155f493625423e5c6c2169c187854" }
 
 sql_query_plan = {git = "https://github.com/subsquid/qplan.git", rev = "658f88f" }
 

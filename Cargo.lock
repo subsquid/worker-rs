@@ -7259,7 +7259,7 @@ dependencies = [
 [[package]]
 name = "sqd-bloom-filter"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "xxhash-rust",
 ]
@@ -7311,7 +7311,7 @@ dependencies = [
 [[package]]
 name = "sqd-metadata"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=fee829e#fee829e5a260204c4b27a65698395b47a6f3ac2f"
+source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=31f556a3030155f493625423e5c6c2169c187854#31f556a3030155f493625423e5c6c2169c187854"
 dependencies = [
  "anyhow",
  "indexmap 2.6.0",
@@ -7358,7 +7358,7 @@ dependencies = [
 [[package]]
 name = "sqd-polars"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "anyhow",
  "arrow",
@@ -7370,12 +7370,12 @@ dependencies = [
 [[package]]
 name = "sqd-primitives"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 
 [[package]]
 name = "sqd-query"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "anyhow",
  "arrow",
@@ -7400,7 +7400,7 @@ dependencies = [
 [[package]]
 name = "sqd-query-engine"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=fee829e#fee829e5a260204c4b27a65698395b47a6f3ac2f"
+source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=31f556a3030155f493625423e5c6c2169c187854#31f556a3030155f493625423e5c6c2169c187854"
 dependencies = [
  "anyhow",
  "arrow",
@@ -7424,7 +7424,7 @@ dependencies = [
 
 [[package]]
 name = "sqd-worker"
-version = "2.17.1"
+version = "2.18.0"
 dependencies = [
  "anyhow",
  "arc-swap",
