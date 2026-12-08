@@ -2,6 +2,7 @@ use std::time::Duration;
 
 use axum::{http::StatusCode, response::IntoResponse};
 use sqd_query::{ColumnDoesNotExist, TableDoesNotExist};
+use sqd_query_engine::error::{error_kind, ErrorKind};
 use tracing::instrument;
 
 use crate::util::hash::sha3_256;
@@ -96,7 +97,12 @@ impl From<std::io::Error> for QueryError {
 
 impl From<anyhow::Error> for QueryError {
     fn from(err: anyhow::Error) -> Self {
-        let is_bad_request = err.is::<TableDoesNotExist>() || err.is::<ColumnDoesNotExist>();
+        let is_bad_request = err.is::<TableDoesNotExist>()
+            || err.is::<ColumnDoesNotExist>()
+            || matches!(
+                error_kind(&err),
+                Some(ErrorKind::TableNotFound | ErrorKind::ColumnNotFound)
+            );
 
         if is_bad_request {
             QueryError::BadRequest(err.to_string())
@@ -150,5 +156,24 @@ impl From<QueryError> for sqd_messages::query_error::Err {
             QueryError::NoAllocation => Err::TooManyRequests(()),
             QueryError::Other(e) => Err::ServerError(e.to_string()),
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use sqd_query_engine::error::{EngineError, ErrorKind};
+
+    use super::QueryError;
+
+    #[test]
+    fn an_engine_column_not_found_is_a_bad_request() {
+        let err = anyhow::Error::new(EngineError::new(ErrorKind::ColumnNotFound, "cost_units"));
+        assert!(matches!(QueryError::from(err), QueryError::BadRequest(m) if m.contains("cost_units")));
+    }
+
+    #[test]
+    fn an_engine_fault_stays_internal() {
+        let err = anyhow::Error::new(EngineError::new(ErrorKind::MalformedChunkData, "bad page"));
+        assert!(matches!(QueryError::from(err), QueryError::Other(_)));
     }
 }
