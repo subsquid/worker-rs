@@ -5800,7 +5800,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "22505a5c94da8e3b7c2996394d1c933236c4d743e81a410bcca4e6989fc066a4"
 dependencies = [
  "bytes",
- "heck 0.5.0",
+ "heck 0.4.1",
  "itertools 0.10.5",
  "log",
  "multimap",
@@ -5820,7 +5820,7 @@ version = "0.13.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "be769465445e8c1474e9c5dac2018218498557af32d9ed057325ec9a41ae81bf"
 dependencies = [
- "heck 0.5.0",
+ "heck 0.4.1",
  "itertools 0.10.5",
  "log",
  "multimap",
@@ -5929,7 +5929,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls 0.23.15",
- "socket2 0.6.1",
+ "socket2 0.5.7",
  "thiserror 2.0.11",
  "tokio",
  "tracing",
@@ -5968,7 +5968,7 @@ dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.6.1",
+ "socket2 0.5.7",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -7259,7 +7259,7 @@ dependencies = [
 [[package]]
 name = "sqd-bloom-filter"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "xxhash-rust",
 ]
@@ -7311,7 +7311,7 @@ dependencies = [
 [[package]]
 name = "sqd-metadata"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=fee829e#fee829e5a260204c4b27a65698395b47a6f3ac2f"
+source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=31f556a3030155f493625423e5c6c2169c187854#31f556a3030155f493625423e5c6c2169c187854"
 dependencies = [
  "anyhow",
  "indexmap 2.6.0",
@@ -7358,7 +7358,7 @@ dependencies = [
 [[package]]
 name = "sqd-polars"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "anyhow",
  "arrow",
@@ -7370,12 +7370,12 @@ dependencies = [
 [[package]]
 name = "sqd-primitives"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 
 [[package]]
 name = "sqd-query"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/data.git?rev=aa62e79#aa62e793baa3d33fe922d8eb5b20bce2788734c0"
+source = "git+https://github.com/subsquid/data.git?rev=a13618e3fa14d90893ebe3cd4722f20d9758f63d#a13618e3fa14d90893ebe3cd4722f20d9758f63d"
 dependencies = [
  "anyhow",
  "arrow",
@@ -7400,7 +7400,7 @@ dependencies = [
 [[package]]
 name = "sqd-query-engine"
 version = "0.1.0"
-source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=fee829e#fee829e5a260204c4b27a65698395b47a6f3ac2f"
+source = "git+https://github.com/subsquid/sqd-query-engine.git?rev=31f556a3030155f493625423e5c6c2169c187854#31f556a3030155f493625423e5c6c2169c187854"
 dependencies = [
  "anyhow",
  "arrow",
